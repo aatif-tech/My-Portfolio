@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Aatif | Aspiring Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Aatif, a BSc IT student at Ramniranjan Jhunjhunwala College building modern web applications."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a class="logo" href="#home">Aatif Salmani</a>
+        <button
+          class="btn"
+          id="menu"
+          aria-expanded="false"
+          aria-controls="links"
+        ></button>
+      
+        <ul id="links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#journey">Journey</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="hero wrap two" id="home">
+        <div>
+          <p class="hi">Hi, I'm Aatif.</p>
+          <h1>Building Digital Experiences That Matter.</h1>
+          <p>
+            <strong
+              >Aspiring Full Stack Developer | BSc IT Student | Web
+              Developer</strong
+            >
+          </p>
+          <p class="mute">
+            I love turning ideas into modern web applications that are clear,
+            useful and pleasant to use.
+          </p>
+          <div class="row">
+            <a class="btn primary" href="#projects">View My Projects</a
+            ><a class="btn" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <pre
+          class="glass"
+          aria-label="Code snippet describing Aatif"
+        ><code><span class="k">const</span> <span class="n">developer</span> = {
+  name: <span class="s">"Aatif Salmani"</span>,
+  studying: <span class="s">"BSc IT"</span>,
+  goal: <span class="s">"Full Stack Engineer"</span>,
+  learning: [<span class="s">"React"</span>, <span class="s">"Node.js"</span>],
+  build() {
+    <span class="k">return</span> <span class="s">"learn → ship → improve"</span>;
+  }
+};</code></pre>
+      </section>
+
+      <section class="wrap" id="about">
+        <h2>About me</h2>
+        <div class="two">
+          <p>
+            I'm a BSc IT student at Ramniranjan Jhunjhunwala College with a
+            strong interest in software engineering. I enjoy the frontend, where
+            design meets code, and I'm exploring the backend to understand how
+            data, servers and APIs make an application work.
+          </p>
+          <p class="mute">
+            I learn best by making practical projects. Each one gives me a real
+            problem to solve and a chance to write better code than last time.
+          </p>
+        </div>
+      </section>
+
+      <section class="wrap" id="stack">
+        <h2>Tech stack</h2>
+        <h3>Working with</h3>
+        <div class="cards" id="know"></div>
+        <h3>Currently learning</h3>
+        <div class="cards" id="learn"></div>
+      </section>
+
+      <section class="wrap" id="projects">
+        <h2>Featured projects</h2>
+        <div id="list"></div>
+      </section>
+
+      <section class="wrap" id="journey">
+        <h2>My development journey</h2>
+        <ol class="timeline">
+          <li>
+            <h3>Frontend foundations</h3>
+            <p class="mute">
+              Learning to structure and style pages with HTML and CSS.
+            </p>
+          </li>
+          <li>
+            <h3>Adding interactivity</h3>
+            <p class="mute">
+              Using JavaScript to make pages respond to people.
+            </p>
+          </li>
+          <li>
+            <h3>Building projects</h3>
+            <p class="mute">
+              Applying what I learn to practical applications, managed with Git
+              and GitHub.
+            </p>
+          </li>
+          <li>
+            <h3>Towards full stack (now)</h3>
+            <p class="mute">
+              Learning React, backend development and databases.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="wrap">
+        <h2>What I'm working on</h2>
+        <ul class="now">
+          <li class="glas">Improving my JavaScript</li>
+          <li class="glas">Learning React.js</li>
+          <li class="glas">Understanding backend development</li>
+          <li class="glas">Practising programming and problem-solving</li>
+          <li class="glas">Building real-world web applications</li>
+        </ul>
+      </section>
+
+      <section class="wrap two" id="contact">
+        <div>
+          <h2>Let's talk</h2>
+          <p class="mute">
+            Have an internship, a project or some feedback? Send me a message.
+          </p>
+          <div class="row social" style="margin-top: 18px"></div>
+        </div>
+        <form class="glass" id="form" novalidate>
+          <label>Name<input name="name" autocomplete="name" /></label>
+          <label
+            >Email<input name="email" type="email" autocomplete="email"
+          /></label>
+          <label>Message<textarea name="message" rows="5"></textarea></label>
+          <button class="btn primary">Send message</button>
+          <p id="status" role="status"></p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <p>Designed &amp; Built by Aatif © <span id="year"></span></p>
+        <div class="row social"></div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
